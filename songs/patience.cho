@@ -1,0 +1,74 @@
+{chordcolor: red}
+{papersize: a5}
+{pdfscale: 0.72}
+{chordspace: 0}
+{spacing: { lyrics: 1.4 }}
+{columns: 2}
+{title: Patience - paciencia}
+{subtitle: Chris Cornell (acoustic version)}
+
+
+{define: Re base-fret 0 frets x x 0 2 3 2}
+{define: Fa#m base-fret 2 frets 2 4 4 2 2 2}
+{define: La base-fret 0 frets x 0 2 2 2 0}
+{define: Mi base-fret 0 frets 0 2 2 1 0 0}
+{define: Si7 base-fret 2 frets x 2 1 2 0 2}
+{define: Fa# base-fret 2 frets 2 4 4 3 2 2}
+
+
+{comment: Intro}
+[Re] [Fa#] (x4) [Re] [Fa#m] [Re] [Fa#m] [Re] [La] [Mi]
+
+{comment: Verse 1}
+[Re] [Fa#m] [La] [Fa#m]Shed a tear 'cause I'm missing you
+I'm still alright to smile
+[Si7] [Mi]Girl, I think about you every day now
+[Re] [Fa#m] [La] [Fa#m]Was a time when I wasn't sure
+You set my mind at ease
+[Si7] [Mi]There ain't no doubt you're in my heart now
+
+{comment: Chorus}
+[Re] [Fa#m] [Re] [Fa#m]Said woman, take it slow
+It'll work itself out fine
+[Re] [La] [Mi]All we need is just a little patience
+[Re] [Fa#m] [Re] [Fa#m]Said sugar, make it slow
+We will come together fine
+[Re] [La] [Mi]All we need is just a little patience
+
+{comment: Verse 2}
+[Re] [Fa#m] [La] [Fa#m]I sit here on the stairs
+I'd rather be alone
+[Si7] [Mi]If I can't have you right now, I'll wait, dear
+[Re] [Fa#m] [La] [Fa#m]Sometimes I get so tense
+I can't speed up the time
+[Si7] [Mi]But you know, love, there's one more thing to consider
+
+{comment: Chorus}
+[Re] [Fa#m] [Re] [Fa#m]Said woman, take it slow
+And things will be just fine
+[Re] [La] [Mi]You and I'll just use a little patience
+[Re] [Fa#m] [Re] [Fa#m]Said sugar, take the time
+'Cause the lights are shining bright
+[Re] [La] [Mi]You and I got what it takes to make it
+
+{comment: Instrumental}
+[Re] [Fa#m] [Re] [Fa#m] [Re] [La] [Mi]
+
+{comment: Bridge}
+[Re] [Fa#m]I've been walking the streets at night
+[La] [Fa#m]Just trying to get it right
+[Re] [Fa#m]Hard to see with so many around
+[La] [Fa#m]You know I don't like being stuck in the crowd
+[Re] [La]And the streets don't change, but maybe the names
+[Fa#m] [La] [Si7]You know I ain't got time for the game
+'Cause I need you
+[Re] [Mi]Yeah, I'll need you
+
+{comment: Chorus}
+[Re] [Fa#m] [Re] [Fa#m]Said woman, take it slow
+It'll work itself out fine
+[Re] [La] [Mi]All we need is just a little patience
+[Re] [Fa#m] [Re] [Fa#m]Said sugar, make it slow
+We will come together fine
+[Re] [La] [Mi]All we need is just a little patience
+[Mi]
