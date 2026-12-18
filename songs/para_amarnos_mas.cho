@@ -1,0 +1,59 @@
+{chordcolor: red}
+{papersize: a5}
+{pdfscale: 0.72}
+{chordspace: 0}
+{spacing: { lyrics: 1.4 }}
+{columns: 2}
+{title: Para Amarnos Más}
+{subtitle: Mijares}
+
+{define Re base-fret 1 frets x x 0 2 3 2}
+{define La base-fret 1 frets x 0 2 2 2 0}
+{define Sim base-fret 1 frets x 2 4 4 3 2}
+{define Mim base-fret 1 frets 0 2 2 0 0 0}
+{define Sol base-fret 1 frets 3 2 0 0 0 3}
+{define Fa#m base-fret 1 frets 2 4 4 2 2 2}
+{define Sol#dim base-fret 1 frets x x 0 1 0 1}
+
+{c: COLOCA LA CEJILLA EN EL PRIMER TRASTE (OPCIONAL PARA FACILITAR LOS ACORDES)}
+
+{comment: Intro}
+[Re] - [La] - [Sim] - [Fa#m] - [Sol] - [La] - [Re]
+
+[Re]Juntos, la inmensidad, [La]un mundo nuestra casa [Sim]chica
+[Sol]El tiempo no importa [La]porque siempre habrá un buen día
+[Re]Para amarnos [La]más.
+
+[Re]Juntos, para inventar, [La]a no aburrirnos, desafiar las [Sim]horas
+[Sol]De un futuro incierto [La]que solo nos sirven
+[Re]Para amarnos [La]más.
+
+{comment: Estribillo}
+[Re]Para amarnos más [Fa#m]nos juramos juntos
+[Sim]Que aunque la vida pase [Mim]los ríos corran
+[La]Y los pájaros emigren [Fa#m]siempre habrá un buen [Sim]día
+[Sol]Para amarnos [La]más.
+
+[Re]Para amarnos más [Fa#m]basta que te mire
+[Sim]Basta que te roce, [Mim]bastan nuestros cuerpos
+[Sol#dim]Húmedos y [Sim]tibios, [Sol]para amarnos [Re]más
+[La]Para amarnos [Re]más.
+
+{comment: Puente}
+[Re]Juntos, la eternidad, [La]dos soledades, un imán [Sim]perfecto
+[Sol]Casi el egoísmo [La]solo para amarnos
+[Re]Para amarnos [La]más.
+
+{comment: Estribillo Final}
+[Re]Para amarnos más [Fa#m]nos juramos juntos
+[Sim]Que aunque la vida pase [Mim]los ríos corran
+[La]Y los pájaros emigren [Fa#m]siempre habrá un buen [Sim]día
+[Sol]Para amarnos [La]más.
+
+[Re]Para amarnos más [Fa#m]basta que te mire
+[Sim]Basta que te roce, [Mim]bastan nuestros cuerpos
+[Sol#dim]Húmedos y [Sim]tibios, [Sol]para amarnos [Re]más
+[La]Para amarnos [Re]más.
+
+{comment: Final}
+[Re] - [La] - [Sim] - [Fa#m] - [Sol] - [La] - [Re]

@@ -1,0 +1,54 @@
+{chordcolor red}
+{papersize: a5}
+{pdfscale: 0.72}
+{chordspace: 0}
+{spacing: { lyrics: 1.4 }}
+{columns: 2}
+{title: La Gloria Eres Tú}
+{subtitle: Luis Miguel (bolero, acordes simplificados)}
+
+{define: Mi base-fret 0 frets 0 2 2 1 0 0}
+{define: Mi7 base-fret 0 frets 0 2 0 1 0 0}
+{define: La base-fret 0 frets x 0 2 2 2 0}
+{define: Lam base-fret 0 frets x 0 2 2 1 0}
+{define: Si7 base-fret 0 frets x 2 1 2 0 2}
+{define: Do7 base-fret 0 frets x 3 2 3 1 0}
+{define: Re base-fret 0 frets x x 0 2 3 2}
+{define: Rem base-fret 0 frets x x 0 2 3 1}
+{define: Fa#m base-fret 2 frets 1 3 3 1 1 1}
+{define: Sol#m base-fret 4 frets 1 3 3 1 1 1}
+{define: Solm base-fret 3 frets 1 3 3 1 1 1}
+{define: Fa#7 base-fret 2 frets 1 3 1 2 1 1}
+{define: Sol#7 base-fret 4 frets 1 3 1 2 1 1}
+
+{comment: Intro (opcional)}
+[Mi] [La] [Si7] [Mi] (x2)
+
+{comment: Verso 1}
+[Mi]Eres mi bien, lo que me tiene extasiado
+[Fa#m]Porque negar que estoy de ti enamorado
+[Lam]De tu dulce alma, [Si7]que es toda sentimiento
+[Mi] [Mi7]
+
+[La]De esos ojazos negros de un raro fulgor
+[Mi] [Fa#m] [Sol#m] [Solm] [Fa#m]Que me dominan e incitan al amor
+[Lam]Eres un encanto, [Si7]eres mi ilusión
+[Mi] [Mi7]
+
+{comment: Puente}
+[La] [Lam]Dios dice que la gloria
+[Sol#m] [Do7]Está en el cielo
+[Fa#m] [Fa#7]Y que es de los mortales
+[Sol#7] [Si7]El consuelo al morir
+
+[La] [Lam]Bendito Dios porque al tenerte yo en vida
+[Mi] [Fa#7] [Sol#m] [Solm]No necesito ir al cielo, tisú
+[Fa#m] [Rem]Alma mía
+[Si7] [Mi] [Mi7]La gloria eres tú
+
+{comment: Repetir Puente}
+(Se repite el puente para la segunda estrofa)
+
+{comment: Outro}
+[Fa#m] [Rem]Alma mía
+[Si7] [Mi]La gloria eres tú

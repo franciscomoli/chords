@@ -1,0 +1,68 @@
+{chordcolor: red}
+{papersize: a5}
+{pdfscale: 0.72}
+{chordspace: 0}
+{spacing: { lyrics: 1.4 }}
+{columns: 2}
+{title: Thank You (Versión Simplificada)}
+{subtitle: Chris Cornell (cover de Led Zeppelin)}
+{time: 4/4}
+
+{c: RASGUEO: ↓ ↓ ↑ ↑ ↓ ↑ (2 abajo, 2 arriba, 1 abajo, 1 arriba)}
+{c: Mano suave, marcando el bajo con el pulgar}
+
+{comment: ACORDES BÁSICOS EN NOTACIÓN LATINA}
+{define Re base-fret 1 frets x x 0 2 3 2}
+{define Do base-fret 1 frets x 3 2 0 1 0}
+{define Sol base-fret 1 frets 3 2 0 0 0 3}
+{define Mim base-fret 1 frets 0 2 2 0 0 0}
+{define Sim base-fret 1 frets x 2 4 4 3 2}
+{define Mi base-fret 1 frets 0 2 2 1 0 0}
+{define Re4 base-fret 1 frets x x 0 2 3 3}
+
+{c: INTRO (x2)}
+[Re] [Re4] [Re] [Do] [Mim] [Re]
+
+{c: VERSO 1}
+[Re]If the sun refused to [Do]shine
+[Mim]I would still be [Re]loving you
+[Re]When mountains crumble to the [Do]sea
+[Mim]There would still be [Re]you and me
+
+[Sim]Kind of woman, I give you my [Mi]all
+[Sim]Kind of woman, [Mi]nothing more
+
+{c: CORO}
+[Do]Little drops of rain
+[Sol]Whisper on the plains
+[Re]Tears of loves lost in the [Re4]days gone [Re]by
+[Do]And my love is strong
+[Sol]Here there is no wrong
+[Re]Together we shall go until [Re4]we [Re]die
+
+{c: VERSO 2}
+[Sim]An inspiration is what you are to [Mi]me
+[Sim]Inspiration, [Mi]love you see
+
+[Re]And so today my world it [Do]smiles
+[Mim]Your hand in mine we [Re]walk the miles
+[Re]But thanks to you, it will be [Do]done
+[Mim]For you, to me, are the [Re]only one
+
+[Sim]Happiness, no more be [Mi]sad
+[Sim]Happiness, [Mi]I am glad
+
+{c: CORO (x2)}
+[Do]Little drops of rain
+[Sol]Whisper on the plains
+[Re]Tears of loves lost in the [Re4]days gone [Re]by
+[Do]And my love is strong
+[Sol]Here there is no wrong
+[Re]Together we shall go until [Re4]we [Re]die
+
+{c: OUTRO}
+[Re]If the sun refused to [Do]shine
+[Mim]I would still be [Re]loving you
+[Re]When mountains crumble to the [Do]sea
+[Mim]There would still be [Re]you and me
+[Re] [Re4] [Re] [Do] [Mim] [Re]

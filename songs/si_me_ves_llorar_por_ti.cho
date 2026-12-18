@@ -1,0 +1,66 @@
+{chordcolor red}
+{papersize: a5}
+{pdfscale: 0.72}
+{chordspace: 0}
+{spacing: { lyrics: 1.4 }}
+{columns: 2}
+{title: Si Me Ves Llorar Por Ti}
+{subtitle: Cristian Castro (tonalidad: Fa mayor)}
+
+{define: Fa base-fret 1 frets 1 3 3 2 1 1}
+{define: Do base-fret 0 frets x 3 2 0 1 0}
+{define: Sib base-fret 1 frets x 1 3 3 3 1}
+{define: Solm base-fret 3 frets 1 3 3 1 1 1}
+{define: Rem base-fret 0 frets x x 0 2 3 1}
+{define: Lam base-fret 0 frets x 0 2 2 1 0}
+{define: Do4 base-fret 0 frets x 3 3 0 1 1}
+{define: Do7 base-fret 0 frets x 3 2 3 1 0}
+{define La base-fret 1 frets x 0 2 2 2 0}
+
+{comment: Intro}
+[Fa] [Do] [Sib] [Fa] (x2)
+
+{comment: Verso 1}
+[Fa]Es preciso [Do]decir que no
+[Sib]cuando se tiene el alma herida[Fa]
+[Do][Rem]
+[Lam]Porque el amor de los dos[Sib] 
+[Fa]el que una vez fue mejor[Do4]
+Hoy me lastima[Do]
+
+[Fa]Es preciso decir [Do]que no
+[Sib]cuando no existe otra salida[Fa]
+[Do][Rem][Lam]Para evitar el dolor[Sib]
+[Fa]para evitar el rencor[Do]
+[Do7]Del amor que hoy termina[Do]
+
+{comment: Puente}
+[Fa]Y estoy pidiéndole a Dios[Do]
+[Sib]Que un buen amor te dé su abrigo[Fa]
+[Fa]Y estoy buscando valor[Do]
+[Sib]para este adiós[Fa]
+[Fa]Yo no te olvido[Do]
+[Do]no te olvido
+
+{comment: Coro}
+[Fa]Y así me quedo sin ti[Rem]
+[Lam]Me quiero morir por dentro[Sib]
+[Do]Qué será de mí[Fa]
+[Rem]Vivir mi sufrimiento[Lam]
+[Rem]Alguna vez sabrás[Lam]
+[Sib]Cuánto te amé[Fa]
+Si me ves llorar por ti[Fa]
+[Sib] [Do] [Fa]
+
+{comment: Verso 2}
+(Repetir Verso 1)
+
+{comment: Puente}
+(Repetir Puente)
+
+{comment: Coro}
+(Repetir Coro)
+
+{comment: Outro}
+[Fa]Si me ves llorar por ti[Do]
+[Sib] [Do] [Fa]

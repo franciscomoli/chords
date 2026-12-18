@@ -1,0 +1,66 @@
+{chordcolor: red}
+{papersize: a5}
+{pdfscale: 0.72}
+{chordspace: 0}
+{spacing: { lyrics: 1.4 }}
+{columns: 2}
+{title: High and Dry}
+{subtitle: Radiohead (The Bends, 1995)}
+{capo: 0}
+
+{define: Fa#menor11 base-fret 0 frets 2 4 4 2 0 0}
+{define: Lasuspendido2 base-fret 0 frets x 0 2 2 0 0}
+{define: Mi base-fret 0 frets 0 2 2 1 0 0}
+{define: Misuspendido4 base-fret 0 frets 0 2 2 2 0 0}
+
+{comment: Intro}
+[Fa#menor11] [Lasuspendido2] [Mi] [Misuspendido4] (x2)
+
+{comment: Verse 1}
+[Fa#menor11]Two jumps in a week, I bet you
+[Lasuspendido2]Think that's pretty clever, don't you, [Mi]boy [Misuspendido4]
+[Fa#menor11]Flying on your motorcycle
+[Lasuspendido2]Watching all the ground beneath you [Mi]drop [Misuspendido4]
+[Fa#menor11]You'd kill yourself for recognition
+[Lasuspendido2]Kill yourself to never, ever [Mi]stop [Misuspendido4]
+[Fa#menor11]You broke another mirror
+[Lasuspendido2]You're turning into something you are [Mi]not [Misuspendido4]
+
+{comment: Chorus}
+[Fa#menor11]Don't leave me [Lasuspendido2]high
+[Mi]Don't leave me dry
+[Fa#menor11]Don't leave me [Lasuspendido2]high
+[Mi]Don't leave me dry
+
+{comment: Verse 2}
+[Fa#menor11]Drying up in conversation
+[Lasuspendido2]You will be the one who cannot [Mi]talk [Misuspendido4]
+[Fa#menor11]All your insides fall to pieces
+[Lasuspendido2]You just sit there wishing you could still make [Mi]love [Misuspendido4]
+[Fa#menor11]They're the ones who'll hate you
+[Lasuspendido2]When you think you've got the world all sussed [Mi]out [Misuspendido4]
+[Fa#menor11]They're the ones who'll spit at you
+[Lasuspendido2]You will be the one screaming [Mi]out [Misuspendido4]
+
+{comment: Chorus}
+[Fa#menor11]Don't leave me [Lasuspendido2]high
+[Mi]Don't leave me dry
+[Fa#menor11]Don't leave me [Lasuspendido2]high
+[Mi]Don't leave me dry
+
+{comment: Interlude}
+[Fa#menor11] [Lasuspendido2] [Mi] (x2)
+
+{comment: Bridge}
+[Fa#menor11]Oh, it's the best thing that you've ever had
+[Lasuspendido2]The best thing that you've ever, ever [Mi]had [Misuspendido4]
+[Fa#menor11]It's the best thing that you've ever had
+[Lasuspendido2]The best thing you've had has gone a[Mi]way [Misuspendido4]
+
+{comment: Chorus}
+[Fa#menor11]So don't leave me [Lasuspendido2]high
+[Mi]Don't leave me dry
+[Fa#menor11]Don't leave me [Lasuspendido2]high
+[Mi]Don't leave me dry
+[Fa#menor11]Don't leave me [Lasuspendido2]high
+[Mi]Don't leave me dry

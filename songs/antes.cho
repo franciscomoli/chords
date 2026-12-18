@@ -1,0 +1,69 @@
+{chordcolor: red}
+{papersize: a5}
+{pdfscale: 0.72}
+{chordspace: 0}
+{spacing: { lyrics: 1.4 }}
+{columns: 2}
+{title: Antes}
+{subtitle: Obie Bermúdez}
+
+{define Fa#m base-fret 2 frets 0 2 2 0 0 0}
+{define Mi base-fret 1 frets 0 2 2 1 0 0}
+{define Re base-fret 1 frets x x 0 2 3 2}
+{define Sim base-fret 2 frets x 0 2 2 1 0}
+{define La base-fret 1 frets x 0 2 2 2 0}
+
+
+{comment: Intro}
+[Fa#m] - [Mi] - [Re] - [Mi]
+[Fa#m] - [Mi] - [Re] - [Mi]
+
+{comment: Verso 1}
+[Fa#m]Jamás imaginé que llegaría este [Mi]día
+Donde apostaría yo toda mi [Re]vida
+[Mi]Por amarte y por hablarte otra [Fa#m]vez
+Pero qué diablos, ya perdí todo mi [Mi]tiempo
+Y por mis errores ahora estoy sufriendo [Re]
+[Mi]Quisiera regresar
+
+{comment: Puente}
+[Sim]Pero antes de [Re] andar y salir de tu vida [La]
+Y andar [Mi] solo, ay 
+[Sim]Quisiera llorar [Re] y sacarme de adentro[La]
+Tus besos, tu [Mi]cuerpo
+
+{comment: Estribillo}
+[La]Antes de olvidar [Mi], quisiera llorarte[Fa#m]
+Una vez más [Re]y soñarte[Mi]
+[La]Antes del libro cerrar, [Mi]quisiera contarte[Fa#m]
+Que no me gustó [Re]su final[Mi], antes[Fa#m]
+
+{comment: Verso 2}
+[Fa#m]Jamás imaginé que llegaría a [Mi]perderte
+Llegué a sentirme tan seguro de [Re]tenerte
+[Mi]Pero ves, mi vida, que no fue [Fa#m]así
+Pero qué diablos, ya perdí todo mi [Mi]tiempo
+Y por mis errores ahora estoy [Re]sufriendo 
+[Mi]Quisiera regresar 
+
+{comment: Puente}
+[Sim]Pero antes de andar y salir de tu [La]vida
+[Mi]Y andar solo, ay 
+[Sim]Quisiera [Re]llorar y sacarme de adentro
+[La]Tus besos, tu [Mi]cuerpo
+
+{comment: Estribillo}
+[La]Antes de olvidar[Mi], quisiera llorarte[Fa#m]
+Una vez más[Re] y soñarte[Mi]
+[La]Antes del libro cerrar[Mi], quisiera contarte [Fa#m]
+Que no me gustó[Re] su final[Mi], antes[Fa#m]
+
+{comment: Estribillo Final}
+[La]Antes de olvidar, [Mi]quisiera llorarte
+[La]Una vez más [Mi]y soñarte
+[Sim]Antes del libro cerrar, [Re]quisiera contarte
+[La]Que no me gustó [Mi]su final, antes
+
+{comment: Final}
+[Fa#m] - [Mi] - [Re] - [Mi]
+[Fa#m]

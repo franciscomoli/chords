@@ -18,6 +18,13 @@ docker run --rm \
   /songs/prueba.cho \
   -o /pdf/prueba.pdf
 
+
+docker run --rm \
+  -v "$PWD/songs:/songs" \
+  -v "$PWD/pdf:/pdf" \
+  cancionero-chordpro \
+  /songs/thank_you.cho \
+  -o /pdf/thank_you.pdf
 ### open pdf
 open pdf/prueba.pdf
 

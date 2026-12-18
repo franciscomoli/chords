@@ -1,0 +1,97 @@
+{chordcolor red}
+{papersize: a5}
+{pdfscale: 0.72}
+{chordspace: 0}
+{spacing: { lyrics: 1.4 }}
+{columns: 2}
+{title: Como Yo Nadie Te Ha Amado}
+{subtitle: Bon Jovi (tonalidad: Mi mayor)}
+
+{define: Mi base-fret 1 frets 0 2 2 1 0 0}
+{define: Si base-fret 1 frets x 2 4 4 4 2}
+{define: Do#m base-fret 4 frets 1 3 4 2 1 1}
+{define: La base-fret 1 frets x 0 2 2 2 0}
+{define: Lam base-fret 1 frets x 0 2 2 1 0}
+{define: La9 base-fret 1 frets x 0 2 4 2 3}
+{define: Re base-fret 1 frets x x 0 2 3 2}
+{define: Sol base-fret 1 frets 3 2 0 0 0 3}
+{define: Sim base-fret 2 frets x 1 3 3 3 1}
+
+{comment: Intro}
+[Mi] [Si] [Do#m] [La] [Lam] [Mi] [Si] (x2)
+
+{comment: Verso 1}
+[Mi]Yo no vi las flores marchitar[Si]
+[Do#m]Ni ese frío en tus ojos al mirar[La]
+[Lam]No, no vi la realidad[Mi]
+[Si]Me ibas a dejar
+
+[Mi]Dicen que la vida, baby[Si]
+[Do#m]No es como la ves[La]
+[Lam]Para aprender hay que caer[Mi]
+[Si]Para ganar hay que perder
+[La]Lo di todo por ti
+
+{comment: Pre-Coro}
+[La]Lloré y lloré[Do#m]
+[Si]Y juré que no iba a perderte[La]
+[Do#m]Traté y traté[Si]
+[La]De negar este amor tantas veces, baby[Si]
+
+{comment: Coro}
+[Mi]Si mis lágrimas fueron en vano[Si]
+[Do#m]Si al final yo te amé demasiado[La]
+[Mi]Como yo, como yo[Si]
+[La9]Nadie te ha amado
+
+{comment: Verso 2}
+[Mi]Cada hora una eternidad[Si]
+[Do#m]Cada amanecer un comenzar[La]
+[Lam]Ilusiones nada más[Mi]
+[Si]Qué fácil fue soñar
+
+[Mi]Tantas noches de intimidad[Si]
+[Do#m]Parecían no acabar[La]
+[Lam]Nos dejamos desafiar[Mi]
+[Si]Y hoy nada es igual
+
+{comment: Pre-Coro}
+[La]Sé que en verdad el amor[Do#m]
+[Si]Al final siempre duele[La]
+[Do#m]No lo pude salvar[Si]
+[La]Y hoy voy a pagarlo con creces, baby[Si]
+
+{comment: Coro}
+[Mi]Si mis lágrimas fueron en vano[Si]
+[Do#m]Si al final yo te amé demasiado[La]
+[Mi]Como yo, como yo[Si]
+[La9]Nadie te ha amado
+
+{comment: Puente / Coro 2}
+[Mi]Esta vez la pasión ha ganado[Si]
+[Do#m]Y por eso sigo esperando[La]
+[Mi]Como yo, como yo[Si]
+[La9]Nadie te ha amado
+
+{comment: Solo}
+[Re] [La] [Sol] [Mi] [Re] [La] [Sol]
+
+{comment: Pre-Coro Final}
+[La]Lloré y lloré[Do#m]
+[Si]Y juré que no iba a perderte[La]
+[Do#m]Traté y traté[Si]
+[La]De negar este amor tantas veces, baby[Si]
+
+{comment: Coro Final}
+[Mi]Si mis lágrimas fueron en vano[Si]
+[Do#m]Si al final yo te amé demasiado[La]
+[Mi]Como yo, como yo[Si]
+[La9]Nadie te ha amado
+
+[Mi]Esta vez la pasión ha ganado[Si]
+[Do#m]Y por eso sigo esperando[La]
+[Mi]Como yo, como yo[Si]
+[La9]Nadie te ha amado
+
+{comment: Outro}
+[Mi] [Si] [La9] [Mi] (x2)

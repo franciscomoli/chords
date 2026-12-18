@@ -16,15 +16,26 @@
 {define Fa base-fret 1 frets 1 3 3 2 1 1}
 {define Sol base-fret 1 frets 3 2 0 0 0 3}
 {define La base-fret 1 frets x 0 2 2 2 0}
-{define Si base-fret 2 frets x 2 4 4 4 2}
+{define Si base-fret 2 frets x 1 3 3 3 1}
 
-{define Lam base-fret 1 frets x 0 2 2 1 0}
-{define Lam7 base-fret 1 frets x 0 2 0 1 0}
+# --- ACORDES MENORES BÁSICOS ---
+{define Dom base-fret 3 frets x 1 3 3 2 1} 
 {define Rem base-fret 1 frets x x 0 2 3 1}
-{define Rem7 base-fret 1 frets x x 0 2 1 1}
 {define Mim base-fret 1 frets 0 2 2 0 0 0}
+{define Fam base-fret 1 frets 1 3 3 1 1 1} 
+{define Solm base-fret 3 frets 1 3 3 1 1 1} 
+{define Lam base-fret 1 frets x 0 2 2 1 0}
+{define Sim base-fret 2 frets x 1 3 3 2 1}  
+
+
+# --- ACORDES MENORES 7 NATURALES (m7) ---
+{define Dom7 base-fret 3 frets x 1 3 1 2 1}
+{define Rem7 base-fret 1 frets x x 0 2 1 1}
 {define Mim7 base-fret 1 frets 0 2 0 0 0 0}
-{define Sim base-fret 2 frets x 2 4 4 3 2}
+{define Fam7 base-fret 1 frets 1 3 1 1 1 1}
+{define Solm7 base-fret 3 frets 1 3 1 1 1 1}
+{define Lam7 base-fret 1 frets x 0 2 0 1 0}
+{define Sim7 base-fret 2 frets x 1 3 1 2 1}  
 
 {define Do7 base-fret 1 frets x 3 2 3 1 0}
 {define Re7 base-fret 1 frets x x 0 2 1 2}
@@ -39,9 +50,9 @@
 {define Sol# base-fret 4 frets 1 3 3 2 1 1}
 {define La# base-fret 6 frets 1 3 3 2 1 1}
 
-{define Do#m base-fret 4 frets x 0 2 2 1 0}
+{define Do#m base-fret 4 frets x 1 3 3 2 1}
 {define Re#m base-fret 6 frets x 0 2 2 1 0}
-{define Fa#m base-fret 2 frets 0 2 2 0 0 0}
+{define Fa#m base-fret 2 frets 1 3 3 1 1 1}
 {define Sol#m base-fret 4 frets 0 2 2 0 0 0}
 {define La#m base-fret 6 frets 0 2 2 0 0 0}
 
@@ -58,10 +69,23 @@
 
 {comment: ACORDES MENORES}
 
-[Lam] Lam (Am)      {diagram: Lam}
+[Dom] Dom (Cm)      {diagram: Dom}
 [Rem] Rem (Dm)      {diagram: Rem}
 [Mim] Mim (Em)      {diagram: Mim}
+[Fam] Fam (Fm)      {diagram: Fam}
+[Solm] Solm (Gm)    {diagram: Solm}
+[Lam] Lam (Am)      {diagram: Lam}
 [Sim] Sim (Bm)      {diagram: Sim}
+
+
+{comment: ACORDES MENORES SEPTIMA 7}
+[Dom7] Dom7 (Cm7)    {diagram: Dom7}
+[Rem7] Rem7 (Dm7)    {diagram: Rem7}
+[Mim7] Mim7 (Em7)    {diagram: Mim7}
+[Fam7] Fam7 (Fm7)    {diagram: Fam7}
+[Solm7] Solm7 (Gm7)  {diagram: Solm7}
+[Lam7] Lam7 (Am7)    {diagram: Lam7}
+[Sim7] Sim7 (Bm7)    {diagram: Sim7}
 
 {column_break}
 {comment: ACORDES MENORES CON SÉPTIMA}
